@@ -18,6 +18,7 @@ repositories {
 }
 
 dependencies {
+    compileOnly 'org.spigotmc:spigot-api:1.12-R0.1-SNAPSHOT'
 }
 
 def targetJavaVersion = 8
@@ -32,7 +33,7 @@ java {
 
 tasks.withType(JavaCompile).configureEach {
     if (targetJavaVersion >= 10 || JavaVersion.current().isJava10Compatible()) {
-        options.release = targetJavaVersion
+        options.release = targetJavaVersion as Property<Integer>
     }
 }
 
