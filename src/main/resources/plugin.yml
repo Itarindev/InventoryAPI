@@ -1,0 +1,4 @@
+name: InventoryAPI
+version: '${version}'
+main: itarin.projects.inventory.InventoryAPI
+authors: [ Itarin ]
